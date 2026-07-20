@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "tile_0",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32632" } },
+"features": [
+{ "type": "Feature", "properties": { "codes": "A_00" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 571230.0, 5266670.0 ], [ 571230.0, 5269670.0 ], [ 568230.0, 5269670.0 ], [ 568230.0, 5266670.0 ], [ 571230.0, 5266670.0 ] ] ] } }
+]
+}
